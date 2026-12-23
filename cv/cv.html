@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Luis Ares — Currículum Vitae</title>
+    <style>
+      @page {
+        size: A4;
+        margin: 16mm 16mm 18mm;
+
+        @bottom-left {
+          content: 'Luis Ares — Currículum Vitae';
+          font: 9pt Arial, Helvetica, sans-serif;
+          color: #64748b;
+          border-top: 1px solid #e2e8f0;
+          vertical-align: middle;
+        }
+
+        @bottom-right {
+          content: 'Página ' counter(page) ' de ' counter(pages);
+          font: 9pt Arial, Helvetica, sans-serif;
+          color: #64748b;
+          border-top: 1px solid #e2e8f0;
+          vertical-align: middle;
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font: 10pt/1.45 Arial, Helvetica, sans-serif;
+        color: #1f2937;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      header {
+        display: flex;
+        justify-content: space-between;
+        gap: 6mm;
+        padding-bottom: 4mm;
+        border-bottom: 2.5px solid #0f2340;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 25pt;
+        line-height: 1.1;
+        color: #0f2340;
+      }
+
+      .role {
+        margin: 3mm 0 2.5mm;
+        font-size: 11pt;
+        font-weight: bold;
+        color: #1d4ed8;
+      }
+
+      .contact {
+        margin: 0;
+        font-size: 9.5pt;
+        line-height: 1.7;
+      }
+
+      .photo {
+        width: 31mm;
+        height: 31mm;
+        flex: none;
+        border-radius: 2mm;
+        object-fit: cover;
+        border: 1px solid #cbd5e1;
+      }
+
+      h2 {
+        margin: 5mm 0 2mm;
+        padding-bottom: 1.2mm;
+        font-size: 12pt;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: #0f2340;
+        border-bottom: 1px solid #cbd5e1;
+        break-after: avoid;
+      }
+
+      p {
+        margin: 0 0 1mm;
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 5mm;
+      }
+
+      li {
+        margin-bottom: 0.5mm;
+      }
+
+      .job {
+        margin-bottom: 3mm;
+      }
+
+      .job h3,
+      .meta {
+        break-after: avoid;
+      }
+
+      li {
+        break-inside: avoid;
+      }
+
+      .job h3 {
+        margin: 0;
+        font-size: 10.5pt;
+        color: #0f2340;
+      }
+
+      .meta {
+        margin: 0.3mm 0 1.2mm;
+        font-size: 9pt;
+        font-weight: bold;
+        color: #64748b;
+      }
+
+
+      .link {
+        color: #1d4ed8;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>Luis Ares</h1>
+        <p class="role">Desarrollador Web Full Stack / Técnico Informático / Administrador de Sistemas</p>
+        <p class="contact">
+          <b>Email:</b> luisaap.dev@gmail.com | <b>Teléfono:</b> 627011358 |
+          <b>Web:</b> <a href="https://www.luisaap.es/">www.luisaap.es</a><br />
+          <b>GitHub:</b> <a href="https://github.com/luisaap-dev">luisaap-dev</a> |
+          <b>LinkedIn:</b> <a href="https://www.linkedin.com/in/luis-ares-302260184/">luis-ares-302260184</a> |
+          <b>Ubicación:</b> Fene, España
+        </p>
+      </div>
+      <img class="photo" src="foto.jpg" alt="Luis Ares" />
+    </header>
+
+    <h2>Perfil profesional</h2>
+    <p>
+      Desarrollador Web y Técnico Informático con formación superior y más de una década en el sector IT.
+      Combino desarrollo Full Stack (React, Next.js, TypeScript, Django, Node.js) con administración de
+      sistemas e infraestructura cloud (OVHcloud, CloudPanel, Vercel), lo que me permite llevar un proyecto
+      desde el código hasta producción. Experiencia en comercio electrónico, pasarelas de pago (Stripe),
+      bases de datos PostgreSQL y MySQL, SEO técnico y seguridad web. Perfil proactivo, orientado a
+      objetivos, resolución de incidencias y trabajo en equipo.
+    </p>
+
+    <h2>Tecnologías y aptitudes</h2>
+    <p><b>Frontend:</b> React, Next.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Bootstrap.</p>
+    <p><b>Backend y software:</b> Node.js, Python, Django, Flask, PHP, Rust, Java, SQL, Stripe.</p>
+    <p><b>Bases de datos:</b> PostgreSQL, MySQL, MariaDB, MongoDB.</p>
+    <p>
+      <b>CMS, cloud y sistemas:</b> WordPress avanzado (entornos multisitio), OVHcloud, CloudPanel, Plesk,
+      Stratos, Linux VPS, Nginx, Vercel, DNS (Don Dominio).
+    </p>
+    <p>
+      <b>Redes y soporte:</b> Microsoft 365, Google Drive, cableado estructurado, TPV y pasarelas de pago,
+      soporte remoto y presencial.
+    </p>
+    <p><b>Herramientas:</b> Git, GitHub, GitHub Copilot, Claude AI, automatización de scripts.</p>
+
+    <h2>Experiencia laboral</h2>
+
+    <div class="job">
+      <h3>Desarrollador Web Freelance</h3>
+      <p class="meta">Agosto 2026 - Actualidad | Fene, España</p>
+      <ul>
+        <li>
+          Aplicación web Full Stack bajo acuerdo de confidencialidad: React y TypeScript (frontend), Django
+          (backend) y Node.js (integración de la pasarela de pago).
+        </li>
+        <li>
+          <b>Pollo Kanalla:</b> web y pedidos online para un restaurante con Next.js y Stripe (tarjeta y
+          Bizum), ticket en PDF y aviso de cada pedido a cocina por WhatsApp.
+        </li>
+        <li>
+          <b>Red Verde Alhendín:</b> plataforma de participación ciudadana con Next.js y PostgreSQL: mapas
+          interactivos, guardado automático, panel con gráficos y mapa de calor, RGPD. Probada con 10.000
+          participaciones.
+        </li>
+        <li>
+          <b>Arquitectura Biótica:</b> web corporativa con Next.js, SEO técnico y despliegue continuo en
+          Vercel.
+        </li>
+        <li>
+          <b>2S Consulting:</b> propuesta de rediseño con Lighthouse 100, seguridad según OWASP y
+          accesibilidad WCAG AA.
+        </li>
+        <li>
+          Demos y más proyectos en
+          <a class="link" href="https://www.luisaap.es/proyectos">www.luisaap.es/proyectos</a>.
+        </li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Administrador de Sistemas / Programador Web</h3>
+      <p class="meta">Proyecto Freelance | Junio 2026 - Agosto 2026 | Fene, España</p>
+      <ul>
+        <li>Despliegue y configuración integral desde cero de servidores VPS/Cloud en OVHcloud.</li>
+        <li>Instalación, securización y puesta en marcha de CloudPanel para la gestión centralizada.</li>
+        <li>
+          Despliegue en producción de 11 instancias independientes de WordPress para un centro de formación
+          (10 alumnos y el profesor), con optimización de recursos Nginx/PHP.
+        </li>
+        <li>
+          Administración de certificados SSL y registros DNS (A, CNAME, TXT) en Don Dominio, enlazados con
+          CloudPanel.
+        </li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Programador Web / Técnico Informático / Mantenimiento General</h3>
+      <p class="meta">FAXPG | Enero 2026 - Abril 2026 | A Coruña, España (sustitución por baja)</p>
+      <ul>
+        <li>Gestión de cuentas, privilegios y auditoría de seguridad en Microsoft 365 y Google Drive.</li>
+        <li>
+          Rediseño estético y funcional de la tienda web; parametrización de pasarelas de pago y puesta a
+          punto de terminales TPV.
+        </li>
+        <li>Montaje y diagnóstico de hardware/software, gestión de impresoras y soporte técnico Helpdesk.</li>
+        <li>
+          Monitorización básica de red local, resolución de incidencias de conectividad y despliegue de
+          cableado estructurado.
+        </li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Programador Web</h3>
+      <p class="meta">Informática de Empresa ATIE, SL | Abril 2024 - Junio 2024 | Fene, España (FCT)</p>
+      <ul>
+        <li>Desarrollo y mantenimiento de aplicaciones web con React, WordPress, PHP y MySQL.</li>
+        <li>Publicación y mantenimiento de proyectos web en entornos Stratos gestionados con Plesk.</li>
+        <li>Mantenimiento preventivo, ensamblado, testeo y optimización de equipos informáticos.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Programador Web</h3>
+      <p class="meta">Plus42 | Septiembre 2023 | A Coruña, España (prácticas IFCD0210)</p>
+      <ul>
+        <li>
+          Planificación y rediseño de la interfaz UI/UX de la plataforma de gestión y planificación de rutas
+          logísticas ERP Gesruta.
+        </li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Técnico Informático Freelance</h3>
+      <p class="meta">2012 - 2017 | Fene, España</p>
+      <ul>
+        <li>Diagnóstico y reparación de equipos de sobremesa y portátiles, incluida sustitución de componentes.</li>
+        <li>Soporte remoto y asesoría personalizada para la adquisición de tecnologías de consumo.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Técnico Informático</h3>
+      <p class="meta">Informática de Empresa ATIE, SL | Septiembre 2011 - Diciembre 2011 | Fene, España (FCT)</p>
+      <ul>
+        <li>
+          Instalación y despliegue físico de cableado y red de telecomunicaciones de datos en un centro
+          educativo.
+        </li>
+        <li>Mantenimiento correctivo de equipos informáticos e impresoras industriales.</li>
+      </ul>
+    </div>
+
+    <h2>Educación</h2>
+    <ul>
+      <li><b>Curso de Programación Java (60 horas)</b> - Informática Easy System (Mayo 2025)</li>
+      <li><b>Desarrollo de aplicaciones web con React</b> - Cluster TIC Galicia (2025)</li>
+      <li>
+        <b>Técnico Superior en Desarrollo de Aplicaciones Web (DAW)</b> - Centro de Formación Profesional
+        Afundación (2024)
+      </li>
+      <li>
+        <b>Certificado Profesional IFCD0210: Desarrollo de Aplicaciones con Tecnología Web</b> - Consellería
+        de Promoción do Emprego e Igualdade (2023)
+      </li>
+      <li><b>Curso de PHP / MySQL (60 horas)</b> - Informática Easy System (Julio 2023)</li>
+      <li><b>Técnico en Sistemas Microinformáticos y Redes (SMR)</b> - CPIFP Rodolfo Ucha Piñeiro (2011)</li>
+    </ul>
+
+    <h2>Otras experiencias laborales</h2>
+    <ul>
+      <li>
+        <b>Encargado de Cocina y Ayudante de Camarero</b> | Círculo Mercantil Industrial | Abril 2025 - Abril 2026
+      </li>
+      <li><b>Ayudante de Cocina</b> | Mesón Mateo | Febrero 2025 - Mayo 2025</li>
+    </ul>
+  </body>
+</html>

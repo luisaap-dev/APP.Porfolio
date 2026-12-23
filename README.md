@@ -49,7 +49,7 @@ Portfolio profesional en tres idiomas: proyectos publicados, experiencia, formac
 | Build | Vite 6 |
 | Estilos | Tailwind CSS 3 + PostCSS + Autoprefixer |
 | Enrutado | React Router 7 con rutas traducidas |
-| Internacionalización | i18next + react-i18next |
+| Internacionalización | i18next 27 + react-i18next 18 |
 | Calidad | ESLint 9 + typescript-eslint |
 | Despliegue | Vercel |
 
@@ -71,10 +71,13 @@ npm run dev
 | `npm run lint` | ESLint sobre todo el proyecto |
 | `npm run build` | Comprobación de tipos + build de producción en `dist/` |
 | `npm run preview` | Sirve el build de `dist/` en local |
+| `npm run cv` | Regenera `public/cv.pdf` a partir de `cv/cv.html` con Chrome en modo headless |
 
 ## Estructura del proyecto
 
 ```
+cv/                      fuente del CV (cv.html y foto)
+scripts/build-cv.mjs     genera public/cv.pdf desde cv/cv.html
 public/                  CV, favicon, imagen para redes, fuentes, robots.txt y sitemap.xml
 src/
   components/            cabecera, pie, filas de proyecto y experiencia, llamadas a la acción
@@ -98,7 +101,8 @@ vercel.json              build y reescritura de rutas para la SPA
 | Textos de la interfaz (menú, botones, títulos de sección) | [`src/i18n.ts`](src/i18n.ts) |
 | La URL de una sección en algún idioma | [`src/utils/routes.ts`](src/utils/routes.ts) |
 | Título, descripción, Open Graph o datos estructurados | [`index.html`](index.html) |
-| CV, favicon, imagen para redes o sitemap | [`public/`](public/) |
+| El CV | [`cv/cv.html`](cv/cv.html) y después `npm run cv` |
+| Favicon, imagen para redes o sitemap | [`public/`](public/) |
 
 Los textos traducibles usan el tipo `LocalizedText` (`{ es, en, gl }`). Los nombres propios y tecnologías pueden ser un `string` simple.
 
