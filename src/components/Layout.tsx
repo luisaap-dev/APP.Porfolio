@@ -17,6 +17,12 @@ function Layout() {
     document.documentElement.lang = currentLanguage
   }, [currentLanguage])
 
+  // Al cambiar de sección, empieza arriba. Depende de la sección y no de la URL
+  // para que cambiar de idioma en la misma página no mueva el scroll.
+  useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
+  }, [routeKey])
+
   useEffect(() => {
     const title =
       routeKey && routeKey !== 'home'
