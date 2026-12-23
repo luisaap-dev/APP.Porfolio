@@ -249,6 +249,22 @@ export const publishedProjects: Project[] = [
     stack: ['Rust', 'tokio', 'MySQL', 'Unity', 'C#', 'Blender'],
   },
   {
+    title: 'Prodigy Custom Server',
+    label: {
+      es: 'Proyecto personal · Hobby',
+      en: 'Personal project · Hobby',
+      gl: 'Proxecto persoal · Hobby',
+    },
+    summary: {
+      es: 'Servidor privado de World of Warcraft: Legion 7.3.5 en español, hecho por pura afición y sin ánimo de lucro: es gratuito y no tiene donaciones, tienda ni pagos de ningún tipo. Núcleo en C++ basado en TrinityCore con contenido y sistemas propios, web en Next.js con registro, gestión de cuenta, foro, estadísticas y reporte de errores, y launcher propio en C#. Proyecto no oficial, sin relación con Blizzard Entertainment.',
+      en: 'A private World of Warcraft: Legion 7.3.5 server in Spanish, made purely as a hobby and not for profit: it is free, with no donations, shop or payments of any kind. A C++ core based on TrinityCore with custom content and systems, a Next.js website with sign-up, account management, a forum, statistics and bug reporting, and a custom launcher in C#. Unofficial project, not affiliated with Blizzard Entertainment.',
+      gl: 'Servidor privado de World of Warcraft: Legion 7.3.5 en español, feito por pura afección e sen ánimo de lucro: é gratuíto e non ten doazóns, tenda nin pagamentos de ningún tipo. Núcleo en C++ baseado en TrinityCore con contido e sistemas propios, web en Next.js con rexistro, xestión de conta, foro, estatísticas e reporte de erros, e launcher propio en C#. Proxecto non oficial, sen relación con Blizzard Entertainment.',
+    },
+    stack: ['C++', 'MySQL', 'Next.js', 'TypeScript', 'C#'],
+    liveUrl: 'https://www.prodigycustomserver.com/',
+    repoUrl: 'https://github.com/luisaap-dev/launcherprodigycustomserver',
+  },
+  {
     title: 'Watch.PY',
     label: {
       es: 'Proyecto final de DAW',
