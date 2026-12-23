@@ -23,9 +23,9 @@ export const profile: Profile = {
     gl: 'Desenvolvedor Web Full Stack · Técnico Informático · Administrador de Sistemas',
   },
   summary: {
-    es: 'Desarrollador Web y Técnico Informático con formación superior y más de una década en el sector IT. Combino desarrollo Full Stack (React, TypeScript, Django, Node.js) con administración de sistemas e infraestructura cloud (OVHcloud, CloudPanel), lo que me permite llevar un proyecto desde el código hasta producción. Experiencia en comercio electrónico e integración de pasarelas de pago. Disponible para proyectos freelance y nuevas oportunidades.',
-    en: 'Web Developer and IT Technician with higher vocational education and more than a decade in the IT sector. I combine Full Stack development (React, TypeScript, Django, Node.js) with systems administration and cloud infrastructure (OVHcloud, CloudPanel), which lets me take a project from code to production. Experience in e-commerce and payment gateway integration. Available for freelance projects and new opportunities.',
-    gl: 'Desenvolvedor Web e Técnico Informático con formación superior e máis dunha década no sector IT. Combino desenvolvemento Full Stack (React, TypeScript, Django, Node.js) con administración de sistemas e infraestrutura cloud (OVHcloud, CloudPanel), o que me permite levar un proxecto desde o código ata produción. Experiencia en comercio electrónico e integración de pasarelas de pagamento. Dispoñible para proxectos freelance e novas oportunidades.',
+    es: 'Desarrollador Web y Técnico Informático con formación superior y más de una década en el sector IT. Combino desarrollo Full Stack (React, Next.js, TypeScript, Django, Node.js) con administración de sistemas e infraestructura cloud (OVHcloud, CloudPanel), lo que me permite llevar un proyecto desde el código hasta producción. Experiencia en comercio electrónico e integración de pasarelas de pago. Disponible para proyectos freelance y nuevas oportunidades.',
+    en: 'Web Developer and IT Technician with higher vocational education and more than a decade in the IT sector. I combine Full Stack development (React, Next.js, TypeScript, Django, Node.js) with systems administration and cloud infrastructure (OVHcloud, CloudPanel), which lets me take a project from code to production. Experience in e-commerce and payment gateway integration. Available for freelance projects and new opportunities.',
+    gl: 'Desenvolvedor Web e Técnico Informático con formación superior e máis dunha década no sector IT. Combino desenvolvemento Full Stack (React, Next.js, TypeScript, Django, Node.js) con administración de sistemas e infraestrutura cloud (OVHcloud, CloudPanel), o que me permite levar un proxecto desde o código ata produción. Experiencia en comercio electrónico e integración de pasarelas de pagamento. Dispoñible para proxectos freelance e novas oportunidades.',
   },
   location: {
     es: 'Fene, Galicia, España',
@@ -90,9 +90,9 @@ export const focusAreas: FocusArea[] = [
       gl: 'Desenvolvemento Full Stack',
     },
     description: {
-      es: 'Aplicaciones web con React, TypeScript, Django y Node.js, incluyendo comercio electrónico e integración de pasarelas de pago.',
-      en: 'Web applications with React, TypeScript, Django and Node.js, including e-commerce and payment gateway integration.',
-      gl: 'Aplicacións web con React, TypeScript, Django e Node.js, incluíndo comercio electrónico e integración de pasarelas de pagamento.',
+      es: 'Aplicaciones web con React, Next.js, TypeScript, Django y Node.js, incluyendo comercio electrónico e integración de pasarelas de pago.',
+      en: 'Web applications with React, Next.js, TypeScript, Django and Node.js, including e-commerce and payment gateway integration.',
+      gl: 'Aplicacións web con React, Next.js, TypeScript, Django e Node.js, incluíndo comercio electrónico e integración de pasarelas de pagamento.',
     },
   },
   {
@@ -123,6 +123,21 @@ export const focusAreas: FocusArea[] = [
 
 export const publishedProjects: Project[] = [
   {
+    title: 'Red Verde Alhendín',
+    label: {
+      es: 'Participación ciudadana · Full Stack',
+      en: 'Civic participation · Full Stack',
+      gl: 'Participación cidadá · Full Stack',
+    },
+    summary: {
+      es: 'Cuestionario de participación ciudadana sobre los espacios verdes de Alhendín (Granada): mapas para trazar recorridos ajustados a calles y caminos de OpenStreetMap, guardado automático con continuación posterior, panel de administración con gráficos, mapa de calor y exportación, y datos anónimos conforme al RGPD. Probado con 10.000 participaciones.',
+      en: 'Civic participation survey about the green spaces of Alhendín (Granada): maps to draw routes snapped to OpenStreetMap streets and paths, autosave with resume-later, an admin dashboard with charts, a heat map and exports, and anonymous data in line with the GDPR. Tested with 10,000 submissions.',
+      gl: 'Cuestionario de participación cidadá sobre os espazos verdes de Alhendín (Granada): mapas para trazar percorridos axustados a rúas e camiños de OpenStreetMap, gardado automático con continuación posterior, panel de administración con gráficos, mapa de calor e exportación, e datos anónimos conforme ao RGPD. Probado con 10.000 participacións.',
+    },
+    stack: ['Next.js', 'TypeScript', 'PostgreSQL (Neon)', 'Leaflet', 'Recharts', 'Vercel'],
+    liveUrl: 'https://www.redverdealhendin.es/',
+  },
+  {
     title: 'Pollo Kanalla',
     label: {
       es: 'Web y pedidos online',
@@ -136,6 +151,37 @@ export const publishedProjects: Project[] = [
     },
     stack: ['Next.js', 'TypeScript', 'Stripe', 'Tailwind CSS'],
     liveUrl: 'https://pollo-kanalla.vercel.app/',
+  },
+  {
+    title: '2S Consulting',
+    label: {
+      es: 'Propuesta de rediseño',
+      en: 'Redesign proposal',
+      gl: 'Proposta de redeseño',
+    },
+    summary: {
+      es: 'Propuesta de rediseño de la home de una consultora de innovación: UI/UX orientada a conversión, cabeceras de seguridad y validación según OWASP, SEO técnico con datos estructurados y accesibilidad WCAG AA. Lighthouse 100 en rendimiento, accesibilidad y buenas prácticas medido en producción.',
+      en: 'Homepage redesign proposal for an innovation consultancy: conversion-focused UI/UX, OWASP-based security headers and validation, technical SEO with structured data and WCAG AA accessibility. Lighthouse 100 for performance, accessibility and best practices, measured in production.',
+      gl: 'Proposta de redeseño da home dunha consultora de innovación: UI/UX orientada á conversión, cabeceiras de seguridade e validación segundo OWASP, SEO técnico con datos estruturados e accesibilidade WCAG AA. Lighthouse 100 en rendemento, accesibilidade e boas prácticas medido en produción.',
+    },
+    stack: ['Next.js', 'TypeScript', 'Tailwind CSS'],
+    liveUrl: 'https://2-s-consulting.vercel.app/',
+    repoUrl: 'https://github.com/luisaap-dev/2SConsulting',
+  },
+  {
+    title: 'Arquitectura Biótica',
+    label: {
+      es: 'Web corporativa',
+      en: 'Corporate website',
+      gl: 'Web corporativa',
+    },
+    summary: {
+      es: 'Web de un estudio de arquitectura sostenible en Granada, con metadatos SEO por página, sitemap, datos estructurados y despliegue continuo en Vercel.',
+      en: 'Website for a sustainable architecture studio in Granada, with per-page SEO metadata, a sitemap, structured data and continuous deployment on Vercel.',
+      gl: 'Web dun estudio de arquitectura sostible en Granada, con metadatos SEO por páxina, sitemap, datos estruturados e despregamento continuo en Vercel.',
+    },
+    stack: ['Next.js', 'TypeScript', 'Vercel'],
+    liveUrl: 'https://www.arquitecturabiotica.com/',
   },
   {
     title: 'La Velada del Año VI',
@@ -189,6 +235,35 @@ export const publishedProjects: Project[] = [
     stack: ['OVHcloud', 'CloudPanel', 'WordPress', 'Nginx', 'PHP', 'Don Dominio'],
   },
   {
+    title: 'Lumbra',
+    label: {
+      es: 'Proyecto personal · En desarrollo',
+      en: 'Personal project · In progress',
+      gl: 'Proxecto persoal · En desenvolvemento',
+    },
+    summary: {
+      es: 'MMORPG 3D de fantasía hecho desde cero: servidores de autenticación y de mundo en Rust con tokio y MySQL, protocolo de red binario propio, cliente en Unity y mundo editado en Blender.',
+      en: 'A 3D fantasy MMORPG built from scratch: authentication and world servers in Rust with tokio and MySQL, a custom binary network protocol, a Unity client and a world edited in Blender.',
+      gl: 'MMORPG 3D de fantasía feito desde cero: servidores de autenticación e de mundo en Rust con tokio e MySQL, protocolo de rede binario propio, cliente en Unity e mundo editado en Blender.',
+    },
+    stack: ['Rust', 'tokio', 'MySQL', 'Unity', 'C#', 'Blender'],
+  },
+  {
+    title: 'Watch.PY',
+    label: {
+      es: 'Proyecto final de DAW',
+      en: 'DAW final project',
+      gl: 'Proxecto final de DAW',
+    },
+    summary: {
+      es: 'Plataforma de streaming Full Stack: frontend en React y API en Django con su ORM.',
+      en: 'Full Stack streaming platform: React frontend and a Django API with its ORM.',
+      gl: 'Plataforma de streaming Full Stack: frontend en React e API en Django co seu ORM.',
+    },
+    stack: ['React', 'Vite', 'Tailwind CSS', 'Django', 'SQLite'],
+    repoUrl: 'https://github.com/luisaap-dev/Full-Stack-WatchPY',
+  },
+  {
     title: {
       es: 'Rediseño ERP Gesruta',
       en: 'Gesruta ERP redesign',
@@ -204,7 +279,8 @@ export const publishedProjects: Project[] = [
       en: 'UI/UX redesign of Gesruta, a logistics route ERP, during my internship at Plus42.',
       gl: 'Redeseño UI/UX do ERP de rutas loxísticas Gesruta, durante as prácticas en Plus42.',
     },
-    stack: [],
+    stack: ['PHP', 'HTML5', 'CSS3'],
+    repoUrl: 'https://github.com/luisaap-dev/PHP-Gesruta',
   },
   {
     title: 'Hierros Santos',
@@ -258,9 +334,9 @@ export const experience: Experience[] = [
       gl: 'Fene',
     },
     detail: {
-      es: 'Aplicación web Full Stack bajo NDA con React, TypeScript, Django y Node.js para la pasarela de pago. Web y pedidos online para Pollo Kanalla con Next.js y Stripe.',
-      en: 'Full Stack web application under NDA with React, TypeScript, Django and Node.js for the payment gateway. Website and online ordering for Pollo Kanalla with Next.js and Stripe.',
-      gl: 'Aplicación web Full Stack baixo NDA con React, TypeScript, Django e Node.js para a pasarela de pagamento. Web e pedidos en liña para Pollo Kanalla con Next.js e Stripe.',
+      es: 'Aplicación web Full Stack bajo NDA con React, TypeScript, Django y Node.js para la pasarela de pago. Web y pedidos online para Pollo Kanalla con Next.js y Stripe. Plataforma de participación ciudadana Red Verde Alhendín con Next.js y PostgreSQL. Web de Arquitectura Biótica y propuesta de rediseño para 2S Consulting.',
+      en: 'Full Stack web application under NDA with React, TypeScript, Django and Node.js for the payment gateway. Website and online ordering for Pollo Kanalla with Next.js and Stripe. Red Verde Alhendín civic participation platform with Next.js and PostgreSQL. Arquitectura Biótica website and a redesign proposal for 2S Consulting.',
+      gl: 'Aplicación web Full Stack baixo NDA con React, TypeScript, Django e Node.js para a pasarela de pagamento. Web e pedidos en liña para Pollo Kanalla con Next.js e Stripe. Plataforma de participación cidadá Red Verde Alhendín con Next.js e PostgreSQL. Web de Arquitectura Biótica e proposta de redeseño para 2S Consulting.',
     },
   },
   {
@@ -455,7 +531,7 @@ export const skills: Skill[] = [
       en: 'Backend',
       gl: 'Backend',
     },
-    items: ['Node.js', 'Python', 'Django', 'Flask', 'PHP', 'Java', 'SQL', 'Stripe'],
+    items: ['Node.js', 'Python', 'Django', 'Flask', 'PHP', 'Rust', 'Java', 'SQL', 'Stripe'],
   },
   {
     category: {
@@ -463,7 +539,7 @@ export const skills: Skill[] = [
       en: 'Databases',
       gl: 'Bases de datos',
     },
-    items: ['MySQL', 'MariaDB', 'MongoDB'],
+    items: ['PostgreSQL', 'MySQL', 'MariaDB', 'MongoDB'],
   },
   {
     category: {
